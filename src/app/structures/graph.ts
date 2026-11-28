@@ -1,0 +1,1 @@
+export class Graph<T>{private edges=new Map<T,Set<T>>();addVertex(v:T){if(!this.edges.has(v))this.edges.set(v,new Set());}connect(a:T,b:T){this.addVertex(a);this.addVertex(b);if(a!==b){this.edges.get(a)!.add(b);this.edges.get(b)!.add(a);}}neighbors(v:T){return [...(this.edges.get(v)??[])];}}
