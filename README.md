@@ -3,9 +3,9 @@ Aplicativo académico en Angular para consultar libros, reservar ejemplares, gua
 
 | Integrante | Usuario GitHub | Rama | Aporte |
 |---|---|---|---|
-| Alan Victoria | `Alan-catalogo` | Angular, catálogo, Trie, Heap, pila, propuesta gráfica |
-| Valeri Anchico | `valeri-cuenta` | Auth, guard, acceso a datos, biblioteca, lista enlazada |
-| Anderson Jurado | anderson-comunidad` | Chat, grafo, SQL, pruebas y documentación |
+| Alan Victoria | `Alan-catalogo` | Angular, catálogo, Trie, Heap, pila, propuesta gráfica 
+| Valeri Anchico | `valeri-cuenta` | Auth, guard, acceso a datos, biblioteca, lista enlazada 
+| Anderson Jurado | anderson-comunidad` | Chat, grafo, SQL, pruebas y documentación 
 
 - Repositorio: https://github.com/frAlanst/Proyecto_EstructuraDatosII.git
 - Frontend Netlify: https://proyecto-estructuradatosii.netlify.app/
