@@ -1,0 +1,5 @@
+import { Component,computed,input,output } from '@angular/core';
+import { Book } from '../core/models';
+import { Graph } from '../structures/graph';
+@Component({selector:'app-related-books',template:`<div class="related"><h3>Lecturas relacionadas</h3><p class="muted">Conexiones por categoría o autor.</p><div class="actions">@for(b of related();track b.id){<button class="outline" (click)="selected.emit(b)">{{b.title}}</button>}@empty{<span>No encontramos conexiones.</span>}</div></div>`})
+export class RelatedBooksComponent {books=input.required<Book[]>();current=input.required<Book>();selected=output<Book>();related=computed(()=>{const books=this.books();const graph=new Graph<number>();for(let i=0;i<books.length;i++){graph.addVertex(books[i].id);for(let j=i+1;j<books.length;j++)if(books[i].category===books[j].category||books[i].author===books[j].author)graph.connect(books[i].id,books[j].id);}const ids=new Set(graph.neighbors(this.current().id));return books.filter(b=>ids.has(b.id));});}
