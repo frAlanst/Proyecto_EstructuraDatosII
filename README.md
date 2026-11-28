@@ -10,7 +10,6 @@ Aplicativo académico en Angular para consultar libros, reservar ejemplares, gua
 - Repositorio: https://github.com/frAlanst/Proyecto_EstructuraDatosII.git
 - Frontend Netlify: https://proyecto-estructuradatosii.netlify.app/
 - Backend: Supabase (servicio administrado, no requiere servidor propio).
-- 
 ## Ejecutar en local (Windows)
  Ejecutar:
 ```powershell
