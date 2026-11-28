@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "tests-build",
+    "types": []
+  },
+  "include": [
+    "tests/**/*.ts",
+    "src/app/structures/**/*.ts",
+    "src/app/core/models.ts"
+  ]
+}
