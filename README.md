@@ -29,3 +29,8 @@ Abrir http://localhost:4200. `npm install` genera `package-lock.json`; no ejecut
 | Grafo no dirigido | Lecturas relacionadas por categoría o autor | `graph.ts` |
 
 
+PD: Usar 
+correo: alan.victoria@uao.edu.co 
+pass: arrozconqueso
+
+En caso que no deje registrar debido al límite de supabase.
