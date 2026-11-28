@@ -1,7 +1,7 @@
 # BiblioCampus | Biblioteca universitaria
 Aplicativo académico en Angular para consultar libros, reservar ejemplares, guardar favoritos y participar en un chat comunitario.
 
-| Integrante | Usuario GitHub | Rama | Aporte |
+| Integrante | Rama | Aporte |
 |---|---|---|---|
 | Alan Victoria | `Alan-catalogo` | Angular, catálogo, Trie, Heap, pila, propuesta gráfica 
 | Valeri Anchico | `valeri-cuenta` | Auth, guard, acceso a datos, biblioteca, lista enlazada 
